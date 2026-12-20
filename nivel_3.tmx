@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.10" tiledversion="1.12.2" orientation="orthogonal" renderorder="right-down" width="25" height="14" tilewidth="32" tileheight="32" infinite="0" nextlayerid="8" nextobjectid="23">
+ <tileset firstgid="1" source="suelo.tsx"/>
+ <layer id="1" name="suelo" width="25" height="14">
+  <data encoding="csv">
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+29,29,29,29,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,29,29,29,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,29,29,29,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,29,29,29,0,0,0,0,0,0,0,0,0,0,0,0,0,
+29,29,29,29,29,29,29,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+</data>
+ </layer>
+ <objectgroup id="5" name="zona_movil">
+  <object id="20" name="zona_movil" x="156" y="26.6667" width="474.667" height="12"/>
+ </objectgroup>
+ <objectgroup id="7" name="ascensor">
+  <object id="5" name="ascensor" x="705.333" y="289.333" width="94.6667" height="33.3333"/>
+  <object id="6" x="677.333" y="-384" width="1.33333"/>
+ </objectgroup>
+ <objectgroup id="2" name="zona_ascensor">
+  <object id="1" name="inicio" x="31.1238" y="409.308">
+   <point/>
+  </object>
+  <object id="19" name="zona_ascensor" x="732" y="1.33333" width="30.6667" height="288" visible="0"/>
+ </objectgroup>
+ <objectgroup id="4" name="meta">
+  <object id="16" name="meta" x="2.66667" y="2.66667" width="120" height="60"/>
+ </objectgroup>
+ <objectgroup id="6" name="spawn"/>
+ <objectgroup id="3" name="plataforma_movil">
+  <object id="13" x="217.333" y="240" height="1.33333"/>
+  <object id="22" name="plataforma_movil" x="574.667" y="62.6667" width="92" height="29.3333"/>
+ </objectgroup>
+</map>

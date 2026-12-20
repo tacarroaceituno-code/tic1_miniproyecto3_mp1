@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.10" tiledversion="1.12.2" orientation="orthogonal" renderorder="right-down" width="25" height="14" tilewidth="32" tileheight="32" infinite="0" nextlayerid="8" nextobjectid="42">
+ <tileset firstgid="1" source="suelo.tsx"/>
+ <layer id="1" name="suelo" width="25" height="14">
+  <data encoding="csv">
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+17,17,17,17,17,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,17,17,17,17,17,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,17,17,17,17,17,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,17,17,17,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+17,17,17,17,17,17,17,17,17,17,17,17,17,17,17,17,17,17,17,17,17,17,17,17,17
+</data>
+ </layer>
+ <objectgroup id="2" name="colisiones">
+  <object id="1" x="1.50645" y="415.78" width="793.899" height="28.6225"/>
+  <object id="7" name="meta" x="706.525" y="355.522" width="87.3741" height="58.7515"/>
+  <object id="19" x="762" y="284" height="2"/>
+  <object id="36" x="60" y="410">
+   <point/>
+  </object>
+ </objectgroup>
+ <objectgroup id="7" name="puerta">
+  <object id="38" name="puerta" x="674" y="318" width="24" height="98"/>
+ </objectgroup>
+ <objectgroup id="6" name="inicio"/>
+ <objectgroup id="3" name="encoder_zone ">
+  <object id="11" name="encoder_zone" type="trigger" x="29.3333" y="27.3333" width="105.333" height="68.6667"/>
+  <object id="12" x="303.333" y="523.333" height="0.666667"/>
+  <object id="13" x="-24" y="-458" width="2"/>
+  <object id="41" x="-160" y="-154" height="6"/>
+ </objectgroup>
+</map>
